@@ -1,0 +1,66 @@
+# --- IDEs ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath/
+.sts4-cache/
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# --- Java / Build Artifacts ---
+# Compiled classes & archives
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Logs & crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+#mvn wrapper: keep the jar if you use it
+# .mvn/  # uncomment to ignore all mvn metadata
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Test/coverage caches
+.junit/
+.surefire-*
+jacoco.exec
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+._*
