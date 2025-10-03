@@ -35,5 +35,6 @@ public class GuessGame {
                 System.out.println("Try a bigger number.");
             }
         }
+        sc.close();
     }
 }
